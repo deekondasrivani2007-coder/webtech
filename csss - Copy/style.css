@@ -1,0 +1,151 @@
+.maincomponent
+{
+    background-color:bisque;
+    text-align:center;
+    color:black;
+}  
+.boxcls
+{
+    border:2px solid red;
+}
+.box
+ {
+    width:180px;
+    height:180px;
+    font-size:6em
+}
+#box1
+{
+    background-color: blue;
+    transition: width 2s , height 4s;
+}
+#box2 
+{
+    background: green;
+    transition: width 2s, height 4s;
+}
+#box3
+{
+    background-color: black;
+    transition:  width 2s, height 4s;
+}
+#box4
+{
+    background-color: darkgreen;
+    transition:  width 2s;
+}
+#box5
+{
+    background-color: yellow;
+    transition: width 2s;
+}
+#box5:hover
+{ 
+    background-color: darkgray;
+    width:450px;
+    height: 250px;
+    height: 250px;
+}
+.newboxs 
+{
+    border: 2px red;
+}
+.newbox{
+    width: 180px;
+    height: 180px;
+    font-size: 6em;
+    border-radius: 18px;
+    background-color: yellowgreen;
+    transition: 2s;
+}
+#b1{
+    background-color: green;
+    transition-timing-function: linear;
+}
+#b1:hover{
+    background-color: limegreen;
+    width: 300px;
+}
+#b2{
+    background-color: rgb(209, 15, 41);
+    transition-timing-function: linear;
+}
+#b2:hover{
+    background-color: rgb(162, 211, 27);
+    width: 300px;
+}
+
+.newrotate{
+    width: 200px;
+    height: 280px;
+    border-radius: 16px;
+    background-color: rgb(105, 42, 107);
+    transition: width 2s,height 2s,transform 2s;
+} 
+.newrotate:hover
+{
+    width: 480px;
+    height: 480px;
+    background-color: blue;
+    transform:rotate(180deg);
+}
+.scrolltext
+{
+    font-family: 'Lucida Sans';
+    font-style: oblique;
+    font-size: 30px;
+    width: 100%;
+    color: green;
+    overflow: hidden;
+    box-sizing: border-box;
+    border: 2px solid orange;
+    white-space: nowrap;
+}
+.scrolltext span
+{
+    display: inline-block;
+    padding-left: 100%;
+    animation-name: scroll-right-left;
+    animation-duration: 15s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes scroll-right-left{
+    from{transform:translatex(100%);}
+    to{transform: translateX(-100%);}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
